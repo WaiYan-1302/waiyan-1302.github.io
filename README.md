@@ -1,61 +1,19 @@
-# Welcome To My Sketch Book — Ideas in Motion
+# Blue Hour • Fingerstyle
+Open site/index.html, or publish the contents of site/ on GitHub Pages. The four interactions and the water renderer remain from v2.
 
-A cinematic, illustrated portfolio for Lin: an interdisciplinary university student exploring engineering, creative technology, music, and visual storytelling.
+Edit source/Fingerstyle.pxo in Pixelorama. Five layers hold a locked seated base, the breathing hoodie, head, wind-driven locks and individual picking fingers. The same fretted chord is held throughout. The base includes the wrist and forearm. Export all visible layers, 16 frames in one horizontal row, 160 × 192 each, transparent, 100% scale without margins. Replace site/assets/guitar.png. Playback is 8 fps, a two-second loop. Reduced motion displays frame one. The original static scene reference and empty template are also included.
 
-The site is built with React, TypeScript, Vite, GSAP/ScrollTrigger, Lucide React, and original layered SVG scenery. It uses normal browser scrolling, remains fully navigable without animation, and respects `prefers-reduced-motion`.
+To update a separate copy of Blue Hour v2, replace site/assets/guitar.png and change player.width/160,12 to player.width/160,8 in site/scene.js.
 
-## Run locally
+## Soft wind revision
+Open source/Breeze.pxo in Pixelorama to edit the 480 × 480 platform. Layers from bottom up are concrete, static contact shadows and moving plants. The loop is 32 frames at 8 fps. The web renderer uses eight local sprite strips so it never has to redraw or distort the concrete to move a plant. Trailing vines and moss stay stationary. source/BlueHour-Crest.pxo is the first-frame scene layout. Hover outlines, text and ocean effects are supplied by the browser.
 
-```bash
-npm install
-npm run dev
-```
+For each wind-* strip in site/assets.js, use the first two item values as frame width and height. Subtract (16, 22) from the corresponding scene position to get the crop origin in Breeze.pxo. Solo the top layer, crop a copy, and export all frames in one untrimmed row without spacing. The lower two layers export at full size to platform.png and plant-shade.png. Keep the new assets.js and site/assets together when updating a previous copy.
 
-Vite prints the local preview URL in the terminal. The default is usually `http://localhost:5173`.
+## Rotary phone edition
+Hover or focus the phone for the contact address. A mouse click or keyboard activation opens the email composer. On touchscreens, tap once to reveal the address, then tap again to compose. Nothing sends automatically. Publishing the site makes the address public. Change it in copy.phone in site/scene.js.
 
-## Validate and build
+The phone and its contact shadow use the same 38 × 34 origin. Open source/phone.pxo to edit the cord and body, dial, receiver and shadow. Hide the shadow when exporting phone.png, then solo the shadow to export phone-shade.png. The four frames in ruins.pxo are separate concrete variants, arranged horizontally in ruins.png. Caustic rotation and waterline shading run in the browser. The static scene layout is source/BlueHour-Crest.pxo.
 
-```bash
-npm run check
-npm run build
-npm run preview
-```
-
-The production output is written to `dist/`.
-
-## Edit the portfolio
-
-- Name, introduction, interests, email, and social links: `src/data/siteConfig.ts`
-- Project titles, descriptions, technologies, status, and URLs: `src/data/projects.ts`
-- Scene asset paths and parallax depth: `src/data/scenes.ts`
-- Color, type, and motion tokens: `src/styles/tokens.css`
-- Layout and responsive composition: `src/styles/global.css`
-- Scene components: `src/sections/`
-- Original artwork: `public/assets/`
-
-Project fields with empty URLs are intentionally rendered as unavailable rather than as dead links. Replace `your-email@example.com` before using the contact button publicly.
-
-## Project details
-
-All project cards open a shared accessible project panel. The panel:
-
-- moves focus to its close button;
-- closes with Escape or a backdrop click;
-- traps keyboard focus while open;
-- restores focus to the originating card;
-- uses a full-screen reading layout on mobile.
-
-## Deploy to Vercel
-
-1. Push the project to a Git repository.
-2. Import the repository in Vercel.
-3. Keep the detected framework as **Vite**.
-4. Use `npm run build` as the build command.
-5. Use `dist` as the output directory.
-6. Deploy.
-
-No runtime environment variables are required for this version.
-
-## Artwork replacement
-
-See [ASSET_GUIDE.md](./ASSET_GUIDE.md) for the scene-layer contract, sizing recommendations, transparency requirements, and the image replacement procedure.
+## Myanmar introduction
+The flag is a 72 × 48 transparent-capable pixel sprite in flag.pxo. It shares the avatar text transform and wave pass. The phone and contact shadow are 38 × 34 with a larger invisible touch target. The exposed concrete is drawn after the ocean displacement pass. Each concrete block sits above water. The four groups of 16 frames in waterline.pxo follow the four variants in ruins.pxo in order. Export as one untrimmed horizontal strip.
