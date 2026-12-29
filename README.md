@@ -1,4 +1,4 @@
-# Blue Hour • Fingerstyle
+# Blue Hour 
 Open site/index.html, or publish the contents of site/ on GitHub Pages. The four interactions and the water renderer remain from v2.
 
 Edit source/Fingerstyle.pxo in Pixelorama. Five layers hold a locked seated base, the breathing hoodie, head, wind-driven locks and individual picking fingers. The same fretted chord is held throughout. The base includes the wrist and forearm. Export all visible layers, 16 frames in one horizontal row, 160 × 192 each, transparent, 100% scale without margins. Replace site/assets/guitar.png. Playback is 8 fps, a two-second loop. Reduced motion displays frame one. The original static scene reference and empty template are also included.
