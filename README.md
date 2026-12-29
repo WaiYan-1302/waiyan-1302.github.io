@@ -1,4 +1,4 @@
-# Blue Hour 
+# Blue Hour • Seagulls
 Open site/index.html, or publish the contents of site/ on GitHub Pages. The four interactions and the water renderer remain from v2.
 
 Edit source/Fingerstyle.pxo in Pixelorama. Five layers hold a locked seated base, the breathing hoodie, head, wind-driven locks and individual picking fingers. The same fretted chord is held throughout. The base includes the wrist and forearm. Export all visible layers, 16 frames in one horizontal row, 160 × 192 each, transparent, 100% scale without margins. Replace site/assets/guitar.png. Playback is 8 fps, a two-second loop. Reduced motion displays frame one. The original static scene reference and empty template are also included.
@@ -15,5 +15,10 @@ Hover or focus the phone for the contact address. A mouse click or keyboard acti
 
 The phone and its contact shadow use the same 38 × 34 origin. Open source/phone.pxo to edit the cord and body, dial, receiver and shadow. Hide the shadow when exporting phone.png, then solo the shadow to export phone-shade.png. The four frames in ruins.pxo are separate concrete variants, arranged horizontally in ruins.png. Caustic rotation and waterline shading run in the browser. The static scene layout is source/BlueHour-Crest.pxo.
 
-## Myanmar introduction
-The flag is a 72 × 48 transparent-capable pixel sprite in flag.pxo. It shares the avatar text transform and wave pass. The phone and contact shadow are 38 × 34 with a larger invisible touch target. The exposed concrete is drawn after the ocean displacement pass. Each concrete block sits above water. The four groups of 16 frames in waterline.pxo follow the four variants in ruins.pxo in order. Export as one untrimmed horizontal strip.
+## Waterline
+The phone and contact shadow are 38 × 34 with a larger invisible touch target. The exposed concrete is drawn after the ocean displacement pass. Each concrete block sits above water. The four groups of 16 frames in waterline.pxo follow the four variants in ruins.pxo in order. Export as one untrimmed horizontal strip.
+
+## Seagull flight
+Edit source/Seagull.pxo in Pixelorama. Four layers hold the far wing, body and tail, near wing, and head. Export all 16 frames in one transparent 1024 × 64 horizontal strip, untrimmed and without padding, as site/assets/gull.png. The scene layout contains only fixed objects. The browser handles flight and the moving shadows.
+
+Adjust settings in site/gulls.js. The first flock enters after a short delay. Once the last bird exits, the next group waits another 9–22 seconds. Each flock independently picks 1–6 birds, a direction, a shallow arc and a cruising speed. Wingbeats and glide durations vary within a group. Reduced motion disables flights. No build step or network access is needed.

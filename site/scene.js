@@ -61,10 +61,6 @@ function label(){
    g.fillStyle='#004f7cce';g.fillText(line,0,y+3,maxWidth);
    g.fillStyle='#efffff';g.fillText(line,0,y,maxWidth)
  });
- if(intro) {
-   g.globalAlpha=.34;g.fillStyle='#003852';g.fillRect(0,133,81,54);
-   g.globalAlpha=.93;g.drawImage(images.flag,0,130,81,54)
- }
  g.restore();live.textContent=copy[selected].join(' ')
 }
 function choose(n){
@@ -136,6 +132,7 @@ function draw(ms){
    sprite(ctx,n,x,y,f)
  }
  ctx.restore();
+ if(!reduced.matches)flight.render(ctx,images.gull,t,W,H);
 }
 // Render at most 30 times per second.
 function tick(now){
@@ -150,8 +147,9 @@ async function boot(){
  const player=images.guitar;
  if(player.height!==192 || player.width%160)throw Error('Expected a single strip of 160 x 192 guitar frames');
  atlas.items.guitar=[160,192,player.width/160,8];
+ flight.prepare(images.gull);
  await document.fonts.load('700 41px Pixel');layout();
- window.onresize=layout;reduced.onchange=()=>{layout();if(!reduced.matches)requestAnimationFrame(tick)};
+ window.onresize=()=>{flight.reset();layout()};reduced.onchange=()=>{flight.reset();layout();if(!reduced.matches)requestAnimationFrame(tick)};
  if(!reduced.matches)requestAnimationFrame(tick)
 }
 boot()
