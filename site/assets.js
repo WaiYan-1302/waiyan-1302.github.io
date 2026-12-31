@@ -138,6 +138,106 @@ const atlas={
       64,
       16,
       24
+    ],
+    "skiff": [
+      88,
+      60
+    ],
+    "wake": [
+      88,
+      60,
+      16,
+      8
+    ],
+    "workshop-shade": [
+      480,
+      480
+    ],
+    "workshop": [
+      480,
+      480
+    ],
+    "campus-shade": [
+      480,
+      480
+    ],
+    "campus": [
+      480,
+      480
+    ],
+    "camp-shade": [
+      480,
+      480
+    ],
+    "camp": [
+      480,
+      480
+    ],
+    "bench": [
+      480,
+      480
+    ],
+    "embers": [
+      480,
+      480
+    ],
+    "skiff-shade": [
+      88,
+      60
+    ],
+    "scope": [
+      16,
+      18,
+      16,
+      8
+    ],
+    "home-foam": [
+      480,
+      480,
+      16,
+      8
+    ],
+    "camp-land": [
+      480,
+      480
+    ],
+    "workshop-land": [
+      480,
+      480
+    ],
+    "campus-land": [
+      480,
+      480
+    ],
+    "campus-foam": [
+      480,
+      480,
+      16,
+      8
+    ],
+    "workshop-foam": [
+      480,
+      480,
+      16,
+      8
+    ],
+    "camp-foam": [
+      480,
+      480,
+      16,
+      8
+    ],
+    "green-leaves": [
+      128,
+      128,
+      32,
+      8
+    ],
+    "blossom-leaves": [
+      128,
+      128,
+      32,
+      8
     ]
   },
   "scene": [
@@ -264,6 +364,47 @@ const atlas={
       "phone",
       385,
       219
+    ],
+    [
+      "skiff",
+      460,
+      78
     ]
-  ]
+  ],
+  "map": {
+    "landscape": [
+      [
+        -55,
+        195
+      ],
+      [
+        420,
+        -8
+      ],
+      [
+        895,
+        195
+      ]
+    ],
+    "portrait": [
+      [
+        0,
+        12
+      ],
+      [
+        330,
+        390
+      ],
+      [
+        0,
+        772
+      ]
+    ],
+    "campusCanopies": [["green-leaves", 21, 138], ["blossom-leaves", 331, 130]],
+    "locations": [
+      "workshop",
+      "campus",
+      "camp"
+    ]
+  }
 };

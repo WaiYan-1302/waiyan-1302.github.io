@@ -11,14 +11,22 @@ canvas{width:100%;height:100%;display:block;image-rendering:pixelated}
 button{-webkit-tap-highlight-color:transparent;position:absolute;background:transparent;border:0;cursor:pointer;touch-action:manipulation;min-width:36px;min-height:36px}
 button:focus-visible{outline:3px dashed #fff;outline-offset:2px}
 output{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
-</style>
+
+</style><link rel="stylesheet" href="details.css">
 <main><canvas aria-label="Guitarist on a tiny island in the sea. Choose an object to read its story."></canvas>
-<button id="guitar" aria-label="Wai Yan Lin • About me"></button>
-<button id="laptop" aria-label="Programming experience"></button>
-<button id="vending" aria-label="Hobbies and trivia"></button>
-<button id="phone" aria-label="Email Wai Yan Lin" aria-describedby="info"></button>
+<button class="original" id="guitar" aria-label="Wai Yan Lin • About me"></button>
+<button class="original" id="laptop" aria-label="Programming experience"></button>
+<button class="original" id="vending" aria-label="Hobbies and trivia"></button>
+<button class="original" id="phone" aria-label="Email Wai Yan Lin" aria-describedby="info"></button>
+<button id="skiff" aria-label="Paper boat · More about me"></button>
+<button id="workshop" hidden aria-label="Projects"></button>
+<button id="campus" hidden aria-label="Education"></button>
+<button id="camp" hidden aria-label="Social Work"></button>
 <output id="info" aria-live="polite"></output></main>
+<dialog aria-labelledby="heading"></dialog>
+
 <script src="assets.js"></script>
 <script src="gulls.js"></script>
+<script src="islands.js"></script>
 <script src="scene.js"></script>
-</html>
+<script src="details.js"></script></html>
